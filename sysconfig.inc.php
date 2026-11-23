@@ -743,10 +743,14 @@ $sysconf['authority_level'][8] = __('Illustrator');
 $sysconf['authority_level'][9] = __('Creator');
 $sysconf['authority_level'][10] = __('Contributor');
 
+
 // system user type
 $sysconf['system_user_type'][1] = __('Librarian');
 $sysconf['system_user_type'][2] = __('Senior Librarian');
 $sysconf['system_user_type'][3] = __('Library Staff');
+$sysconf['system_user_type'][4] = __('Head Librarian');
+$sysconf['system_user_type'][5] = __('System Librarian');
+$sysconf['system_user_type'][6] = __('Teacher Librarian');
 
 // redirect to mobile template on mobile mode
 if (defined('LIGHTWEIGHT_MODE') AND !isset($_COOKIE['FULLSITE_MODE']) AND isset($sysconf['template']['responsive']) && (bool)$sysconf['template']['responsive'] === false) {
