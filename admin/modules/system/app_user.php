@@ -150,7 +150,6 @@ if (isset($_POST['saveData'])) { //echo '<pre>'; var_dump($_SESSION); echo '</pr
         toastr(__('Invalid form submission token!'))->error();
         exit();
     } else {
-        // simbio_dbop uses prepared statements, so values must not be pre-escaped
         $data['username'] = trim($userName);
         $data['realname'] = trim($realName);
         $data['user_type'] = (integer)$_POST['userType'];
